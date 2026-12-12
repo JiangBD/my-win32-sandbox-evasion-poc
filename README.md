@@ -10,7 +10,7 @@ Modern automated malware sandboxes rely on synthetic UI interaction (automated c
 
 Rather than relying on fragile VM-artifact checks (e.g., registry keys or MAC addresses), the binary acts as a benign Vietnamese personal-information form (`Thông tin cá nhân`) and gates payload reconstruction behind **human-interaction timing** and **locale-aware cryptographic input verification**.
 
-* **Course Context:** NT205 – Introduction to Red Team
+* **Course Context:** NT2oS – Introduction to Red Team
 * **Platform & Stack:** Windows 10/11 (Win32 API, Common Controls v6, Windows CNG `bcrypt.lib`, `normaliz.lib`)
 * **VirusTotal Benchmark (Academic Lab Build):** Evaded **60 / 62** engines (**2 / 62** detection rate)
 
