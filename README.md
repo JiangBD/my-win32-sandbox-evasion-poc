@@ -2,7 +2,7 @@
 Academic (NT2oS lab) Win32 C++ PoC for behavioral anti-analysis and sandbox evasion
 # Win32 Behavioral Anti-Analysis & Sandbox Evasion PoC
 
-> **Ethical Disclaimer:** Developed strictly for academic research and defensive education under the **NT205 – Introduction to Red Team** course. This repository contains **source code only** and reconstructs a benign proof-of-execution artifact (`recod.png`) rather than malicious shellcode or destructive payloads.
+> **Ethical Disclaimer:** Developed strictly for academic research and defensive education under the **NT2oS – Introduction to Red Team** course. This repository contains **source code only** and reconstructs a benign proof-of-execution artifact (`recod.png`) rather than malicious shellcode or destructive payloads.
 
 ## Overview
 
