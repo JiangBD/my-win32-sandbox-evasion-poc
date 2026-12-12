@@ -348,9 +348,6 @@ namespace {
         std::vector<uint8_t> extracted = LoadEmbeddedPng(TEXT("ETBIN_PNG"));
 
         std::vector<uint8_t> backbone = LoadEmbeddedPng(TEXT("BBBIN_PNG"));
-        if (extracted.size() != backbone.size()) {
-            throw std::runtime_error("The ext and bkb sizes do not match");
-        }
 
         for (std::size_t partIndex = 0; partIndex < extracted.size(); ++partIndex) {
             backbone[partIndex * lstride] = extracted[partIndex];       
